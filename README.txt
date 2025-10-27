@@ -1,24 +1,4 @@
-sk-f7960bc80dec43f7af5efe57a11d68ce
-window.DEEPSEEK_API_KEY = "sk-f7960bc80dec43f7af5efe57a11d68ce";
 
-export OPENAI_API_KEY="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"
-
-
-进行一项 **雷诺平均模拟（RAS，Reynolds-Averaged Simulation）** 的 *pitzDaily* 案例计算。
-采用 **PIMPLE 算法**。
-计算域为一个 **二维、毫米尺度的通道几何结构**。
-
-边界条件如下：
-
-* **入口（左侧）**：速度固定为 **10 m/s**；
-* **出口（右侧）**：压力设为 **零梯度（zeroGradient）**；
-* **上下壁面**：**无滑移边界（no-slip）**。
-
-时间步长设为 **0.00001 s**；
-每 **0.001 s** 输出一次结果；
-计算终止时间为 **0.08 s**。
-
-运动黏度（ν）取值 **1 × 10⁻⁵ m²/s**。
 
 ai-chat-frontend/
 ├── index.html                # 页面骨架，挂载各个 UI 区域并引入入口脚本
